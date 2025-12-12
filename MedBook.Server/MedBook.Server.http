@@ -1,0 +1,6 @@
+@MedBook.Server_HostAddress = http://localhost:5071
+
+GET {{MedBook.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
